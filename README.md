@@ -12,65 +12,37 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+1. **Start Base Sketch:** Click **Sketch > Create Sketch** and select the **Front (XZ) Plane**.
+2. **Draw Main Body Rectangle:** Select **Sketch > Rectangle > Center Rectangle**, click the origin, press **Tab**, enter **100 mm** (width) and **50 mm** (height), click to place, and click **Finish Sketch**.
+ <img width="1280" height="460" alt="image" src="https://github.com/user-attachments/assets/35d4909e-98c9-44f1-b967-e4fd31cc46e9" />
 
-   Select Sketch > Create Sketch.
+3. **Extrude Main Body:** Click **Extrude**, select the **100 mm × 50 mm** rectangle profile, enter **30 mm** (**15 + 15 mm** depth), and press **Enter**.
+4. **Start Front Face Sketch:** Click **Sketch > Create Sketch** and select the **front face** of the extruded rectangular block.
+5. **Draw Front Cylindrical Boss:** Select **Sketch > Circle > Center Diameter Circle**, pick the center point on the front face, enter **50 mm** (**ø50**), and Click **Finish Sketch**.
+6. **Extrude Front Cylinder:** Click **Extrude**, select the **50 mm** **circle profile**, enter **20 mm** distance, and press **Enter**.
+7. **Start Top Surface Sketch:** Click **Sketch > Create Sketch** and select the **top face** of the main rectangular block.
+8. **Draw Top Features:** Sketch the top-surface elements shown in the isometric view:
+* A **ø20 mm** circle on the right side (offset **15 mm** from the back/right edges as dimensioned).
+* The central stepped/angled block profile with the **45°** inclined face.
+* The small rectangular pad on the left side (**15 mm** width).
+  <img width="1280" height="512" alt="image" src="https://github.com/user-attachments/assets/e009053f-4a7d-423a-a7d0-5b64a9baff44" />
 
- ### STEP-2:  Select the Sketch Plane
+* Click **Finish Sketch**.
 
-   Select the Front (XZ) Plane
 
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+9. **Extrude Top Features:** Click **Extrude**, select each sketched top profile, enter its respective height (**10 mm** for the top projections as indicated on the right side), and press **Enter**.
+10. **Verify & Save:** Inspect the final 3D solid model against the isometric drawing and save the file.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="1230" height="546" alt="image" src="https://github.com/user-attachments/assets/8b5bc07f-271f-44dd-861e-98a9f5d66a71" />
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/2e10b10f-6d06-4880-9d5f-206155112c39" />
+
+
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
